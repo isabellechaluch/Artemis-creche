@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ártemis Creche · Hotel | Hospedagem e creche para cães em São Luís – MA</title>
+  <meta name="description" content="Hotel e creche para cães em São Luís. Liberdade para brincar e socializar, grande área verde, supervisão 24 horas e médico veterinário no local. Reserve pelo WhatsApp.">
+  <meta name="theme-color" content="#0F1E3A">
+  <meta property="og:title" content="Ártemis Creche · Hotel — Seu pet em casa, mesmo longe de casa.">
+  <meta property="og:description" content="Hospedagem e creche para cães em São Luís com supervisão 24h e veterinário no local.">
+  <meta property="og:locale" content="pt_BR">
+  <link rel="icon" type="image/svg+xml" href="assets/artemis-v3-inicial-simbolo-positivo.svg">
+
+  <!-- Fontes da marca: Prata (títulos) + Jost (textos) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&family=Prata&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <!-- Ativa o modo "JS" antes da pintura para evitar piscadas nas animações -->
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- ===== SPRITE DE ÍCONES (SVG inline, reutilizado com <use>) ===== -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7Z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-whatsapp" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 15l-1.4 5 5.2-1.4A9.9 9.9 0 1 0 12.04 2Zm0 18.1a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3a8.2 8.2 0 1 1 7 3.9Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.6 11.6 0 0 0 4.4 3.9c1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/><path d="M15.5 14.2A3.2 3.2 0 0 1 11.3 11a3.2 3.2 0 1 0 4.2 3.2Z"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></symbol>
+    <symbol id="i-leash" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2.5"/><path d="M8 7.5c3 2 5 5 5.5 9"/><path d="M11 21h6l1-4.5h-6Z"/><path d="M17 4l3 3"/></symbol>
+    <symbol id="i-house-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20H3Z"/><path d="M12 17s-3.5-2-3.5-4.3A1.9 1.9 0 0 1 12 11.6a1.9 1.9 0 0 1 3.5 1.1C15.5 15 12 17 12 17Z"/></symbol>
+    <symbol id="i-steth" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3v5a4 4 0 0 0 8 0V3"/><path d="M10 12v2a5 5 0 0 0 10 0v-1.5"/><circle cx="20" cy="10.5" r="2"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19c0-9 6-14 15-14 0 9-5 15-14 15"/><path d="M5 19 14 10"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6Z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h3.5l1.5 4.5-2 1.5a12 12 0 0 0 7 7l1.5-2L21 15.5V19a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2Z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6 8.5 7 8.5-7"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-7.5H16l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.5V4.4A20 20 0 0 0 14.3 4c-2.2 0-3.8 1.4-3.8 3.9v2.6H8v3h2.5V21Z"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9Z"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4Z"/><path d="M8 10h8M8 13h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- ===================================================================
+       1. NAVBAR
+       =================================================================== -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Navegação principal">
+      <a href="index.html" class="nav__logo" aria-label="Ártemis Creche e Hotel — página inicial">
+        <img class="logo-pos" src="assets/artemis-v3-inicial-horizontal-positivo.svg" alt="" width="180" height="64">
+        <img class="logo-neg" src="assets/artemis-v3-inicial-horizontal-negativo.svg" alt="" width="180" height="64">
+      </a>
+
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav__menu" id="menu-principal">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html">Página Inicial</a></li>
+          <li><a class="nav__link" href="#">Sobre nós</a></li>
+          <li><a class="nav__link" href="hotel-pet.html">Hotel pet</a></li>
+          <li><a class="nav__link" href="#">Day care</a></li>
+          <!-- "Serviços" apenas abre o submenu (não é um link) -->
+          <li class="nav__item--has-sub">
+            <button class="nav__link nav__sub-toggle" type="button" aria-expanded="false" aria-controls="submenu-servicos">
+              Serviços <svg class="nav__chevron" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <ul class="nav__submenu" id="submenu-servicos">
+              <li><a class="nav__sublink" href="#"><svg aria-hidden="true"><use href="#i-leash"/></svg><span><strong>Dog walk</strong><small>Passeio de cães</small></span></a></li>
+              <li><a class="nav__sublink" href="#"><svg aria-hidden="true"><use href="#i-house-heart"/></svg><span><strong>Pet sitter</strong><small>Cuidador de pets em domicílio</small></span></a></li>
+            </ul>
+          </li>
+          <li><a class="nav__link" href="#">Reserva</a></li>
+        </ul>
+        
+         <a class="btn btn--sm" href="https://wa.me/5598987811784?text=Ol%C3%A1%2C%20%C3%81rtemis!%20Gostaria%20de%20reservar%20uma%20estadia%20para%20o%20meu%20c%C3%A3o." target="_blank" rel="noopener" aria-label="Reservar pelo WhatsApp (abre em nova aba)">
+              <svg aria-hidden="true"><use href="#i-whatsapp"/></svg> Fale conosco
+            </a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- ===================================================================
+         2. HERO — título central + palco com 3 cães (inspirado na ref. 1)
+         =================================================================== -->
+    <section class="hero" aria-labelledby="hero-titulo">
+      <div class="deco-moon" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero__intro">
+          <!-- <p class="eyebrow" data-reveal>Hotel · Creche · Dog walk · Pet sitter</p> -->
+            <div class="moon-rule" aria-hidden="true"><svg class="i-moon"><use href="#i-moon"/></svg></div>
+          <h1 class="hero__title" id="hero-titulo" data-split>A segunda casa do seu pet</h1>
+          <p class="hero__lead" data-reveal style="--i:3">Hospedagem e creche para cães em São Luís com espaço amplo, grande área verde, supervisão 24 horas e médico veterinário no local.</p>
+          <div class="btn-row" style="--i:4">
+            <a class="btn" href="https://wa.me/5598987811784?text=Ol%C3%A1%2C%20%C3%81rtemis!%20Gostaria%20de%20reservar%20uma%20estadia%20para%20o%20meu%20c%C3%A3o." target="_blank" rel="noopener" aria-label="Reservar pelo WhatsApp (abre em nova aba)">
+              <svg aria-hidden="true"><use href="#i-whatsapp"/></svg> Reservar pelo WhatsApp
+            </a>
+            <a class="btn btn--ghost" href="#servicos">Conhecer os serviços <svg class="i-arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+        </div>
+
+        <!-- Palco: três painéis com três cães diferentes -->
+        <div class="hero__stage">
+          <article class="stage-card stage-card--left hero-rise" style="--i:2">
+            <img class="stage-card__face" src="assets/beagle-face.webp" alt="Beagle espiando por cima do card" width="380" height="195" loading="eager">
+            <div class="stage-card__body">
+              <span class="stage-icon" aria-hidden="true"><img src="assets/dog-head-profile-svgrepo-com 1.svg" alt=""></span>
+              <h3 class="stage-card__label">Todos os portes</h3>
+              <p>Atendemos todos os portes e raças</p>
+            </div>
+          </article>
+
+          <article class="stage-card stage-card--center hero-rise" style="--i:1">
+            <img class="stage-card__face" src="assets/bulldog-face.webp" alt="Buldogue inglês espiando por cima do card" width="440" height="220" loading="eager">
+            <div class="stage-card__body">
+              <h2>Liberdade com segurança, todos os dias</h2>
+              <a class="btn btn--sm" href="#servicos">Ver serviços <svg class="i-arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+
+          <article class="stage-card stage-card--right hero-rise" style="--i:3">
+            <img class="stage-card__face" src="assets/pug-face.webp" alt="Pug espiando por cima do card" width="410" height="215" loading="eager">
+            <div class="stage-card__body">
+              <span class="stage-icon" aria-hidden="true"><svg><use href="#i-steth"/></svg></span>
+              <h3 class="stage-card__label">Veterinário no local</h3>
+              <p>acompanhamento de verdade</p>
+            </div>
+          </article>
+        </div>
+
+        <ul class="trust" data-stagger aria-label="Diferenciais">
+          <li class="chip"><svg class="i-moon" aria-hidden="true"><use href="#i-moon"/></svg> Liberdade para brincar</li>
+          <li class="chip"><svg class="i-moon" aria-hidden="true"><use href="#i-moon"/></svg> Grande área verde</li>
+          <li class="chip"><svg class="i-moon" aria-hidden="true"><use href="#i-moon"/></svg> Cães de todos os tamanhos</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         3. SERVIÇOS — visão geral em 4 cards
+         =================================================================== -->
+    <section class="section section--nevoa" id="servicos" aria-labelledby="servicos-titulo">
+      <div class="container">
+        <header class="section-head section-head--center" data-reveal>
+          <div class="moon-rule" aria-hidden="true"><svg class="i-moon"><use href="#i-moon"/></svg></div>
+          <p class="eyebrow">Nossos serviços</p>
+          <h2 id="servicos-titulo">Cuidado para cada momento da rotina do seu cão</h2>
+          <p>Da estadia de férias ao passeio de todo dia: escolha o que faz sentido para vocês dois.</p>
+        </header>
+
+        <div class="services-grid" data-stagger>
+          <article class="service-card service-card--featured" id="hotel-pet">
+            <div class="service-card__icon" aria-hidden="true"><svg><use href="#i-home"/></svg></div>
+            <span class="service-card__tag">Hospedagem</span>
+            <h3>Hotel Pet</h3>
+            <p>Estadias curtas ou longas num ambiente familiar, carinho e acompanhamento veterinário.</p>
+            <a class="link-arrow" href="hotel-pet.html">Conhecer o hotel <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="service-card" id="day-care">
+            <div class="service-card__icon" aria-hidden="true"><svg><use href="#i-sun"/></svg></div>
+            <span class="service-card__tag">Creche canina</span>
+            <h3>Day care</h3>
+            <p>Um dia inteiro de brincadeiras, socialização e gasto de energia enquanto você trabalha.</p>
+            <a class="link-arrow" href="day-care.html">Conhecer a creche <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="service-card" id="dog-walk">
+            <div class="service-card__icon" aria-hidden="true"><svg><use href="#i-leash"/></svg></div>
+            <span class="service-card__tag">Passeio de cães</span>
+            <h3>Dog walk</h3>
+            <p>Passeios no bairro com condutores atentos, no ritmo e no tamanho do seu cão.</p>
+            <a class="link-arrow" href="dog-walk.html">Saiba mais <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="service-card" id="pet-sitter">
+            <div class="service-card__icon" aria-hidden="true"><svg><use href="#i-house-heart"/></svg></div>
+            <span class="service-card__tag">Cuidador em domicílio</span>
+            <h3>Pet sitter</h3>
+            <p>Visitas com alimentação, água fresca, carinho e brincadeira no seu cantinho.</p>
+            <a class="link-arrow" href="pet-sitter.html">Saiba mais <span aria-hidden="true">→</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         4. DIFERENCIAIS — foto em forma orgânica + lista numerada (ref. 2)
+         =================================================================== -->
+    <section class="section" id="diferenciais" aria-labelledby="dif-titulo">
+      <div class="container why">
+        <div class="why__media" data-reveal="left">
+          <div class="why__blob" aria-hidden="true"></div>
+          <figure class="why__photo arch" data-parallax="0.05">
+            <img src="https://images.unsplash.com/photo-1588943211346-0908a1fb0b01?w=700&h=875&fit=crop" alt="Cão deitado de barriga para cima na grama, relaxado" width="700" height="875" loading="lazy">
+          </figure>
+          <div class="why__float">
+            <svg class="i-moon" aria-hidden="true" style="width:34px;height:34px"><use href="#i-moon"/></svg>
+            <div><strong>Livres</strong><span>para brincar, interagir e fazer amigos</span></div>
+          </div>
+        </div>
+
+        <div>
+          <header class="section-head" data-reveal>
+            <div class="moon-rule" aria-hidden="true"><svg class="i-moon"><use href="#i-moon"/></svg></div>
+            <p class="eyebrow">Por que a Ártemis</p>
+            <h2 id="dif-titulo">Cuidado de dia, proteção de noite</h2>
+          </header>
+          <ol class="why__list" data-stagger>
+            <li class="why__item">
+              <span class="why__num" aria-hidden="true">01</span>
+              <div><h3>Veterinário no local</h3><p>Acompanhamento, administração de medicamentos e atendimento rápido se precisar.</p></div>
+            </li>
+            <li class="why__item">
+              <span class="why__num" aria-hidden="true">02</span>
+              <div><h3>Liberdade durante o dia</h3><p>Os cães brincam soltos, interagem, fazem amigos e descansam quando querem.</p></div>
+            </li>
+            <li class="why__item">
+              <span class="why__num" aria-hidden="true">03</span>
+              <div><h3>Supervisão 24 horas</h3><p>Equipe presente o tempo todo. À noite, cada hóspede descansa no seu espaço individual.</p></div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         5. COMO FUNCIONA — 3 passos sobre céu estrelado
+         =================================================================== -->
+    <section class="section section--navy" id="como-funciona" aria-labelledby="como-titulo">
+      <div class="stars" aria-hidden="true"></div>
+      <div class="deco-moon" aria-hidden="true"></div>
+      <div class="container" style="position:relative">
+        <header class="section-head section-head--center" data-reveal>
+          <div class="moon-rule" aria-hidden="true"><svg class="i-moon"><use href="#i-moon"/></svg></div>
+          <p class="eyebrow">Como funciona</p>
+          <h2 id="como-titulo" class="on-dark">Três passos até <br>a primeira estadia</h2>
+          <p>Simples para você, tranquilo para ele.</p>
+        </header>
+
+        <ol class="steps" data-stagger>
+          <li class="step">
+            <span class="step__num" aria-hidden="true">1</span>
+            <h3>Contato</h3>
+            <p>Fale com a gente pelo WhatsApp ou formulário. Contamos como funciona e tiramos todas as dúvidas.</p>
+          </li>
+          <li class="step">
+            <span class="step__num" aria-hidden="true">2</span>
+            <h3>Avaliação</h3>
+            <p>Conhecemos o seu cão: temperamento, saúde, carteira de vacinação e rotina de alimentação.</p>
+          </li>
+          <li class="step">
+            <span class="step__num" aria-hidden="true">3</span>
+            <h3>Confirmação</h3>
+            <p>Reserva confirmada! É só trazer a bagagem dele e viajar com o coração tranquilo.</p>
+          </li>
+        </ol>
+        <div class="steps-cta" data-reveal>
+          <a class="btn" href="#contato">Começar agora <svg class="i-arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         6. SOBRE — história, ambiente familiar e compromisso
+         =================================================================== -->
+    <section class="section" id="sobre" aria-labelledby="sobre-titulo">
+      <div class="container about">
+        <div class="about__text">
+          <header class="section-head" data-reveal style="margin-bottom:1.5rem">
+            <div class="moon-rule" aria-hidden="true"><svg class="i-moon"><use href="#i-moon"/></svg></div>
+            <p class="eyebrow">Quem somos</p>
+            <h2 id="sobre-titulo">Um lar tranquilo, sob o olhar da lua</h2>
+          </header>
+          <p class="lead" data-reveal>Na mitologia grega, Ártemis é a deusa da lua e protetora dos animais: alguém que cuida, vigia e acolhe, de dia e de noite.</p>
+          <p data-reveal>A Ártemis nasceu em São Luís do desejo de oferecer aos cães o que gostaríamos para os nossos: um ambiente de casa, com espaço para correr, gente que conhece cada hóspede pelo nome e cuidado veterinário de verdade.</p>
+
+
+          <div class="about__stats" data-stagger>
+            <div class="stat"><span class="stat__num" data-count="24" data-suffix="h">24h</span><span class="stat__label">de supervisão contínua</span></div>
+            <div class="stat"><span class="stat__num">Livres</span><span class="stat__label">para brincar e socializar</span></div>
+            <div class="stat"><span class="stat__num">P a G</span><span class="stat__label">cães de todos os portes</span></div>
+          </div>
+        </div>
+
+        <div class="about__collage" data-reveal="right">
+          <figure class="tall" data-parallax="0.05"><img src="https://images.unsplash.com/photo-1552053831-71594a27632d?w=520&h=860&fit=crop" alt="Golden retriever sentado em um deck de madeira, com uma flor na boca" width="520" height="860" loading="lazy"></figure>
+          <figure class="sq"><img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=500&h=500&fit=crop" alt="Dois cães pequenos correndo juntos por um caminho de terra" width="500" height="500" loading="lazy"></figure>
+          <figure class="sq"><img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=500&h=500&fit=crop" alt="Cão pastor de pelagem tricolor sorrindo" width="500" height="500" loading="lazy"></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         7. GALERIA — grade de fotos (substituir por fotos reais da Ártemis)
+         =================================================================== -->
+    <section class="section section--cream2" id="galeria" aria-labelledby="galeria-titulo">
+      <div class="container">
+        <header class="section-head section-head--center" data-reveal>
+          <div class="moon-rule" aria-hidden="true"><svg class="i-moon"><use href="#i-moon"/></svg></div>
+          <p class="eyebrow">Galeria</p>
+          <h2 id="galeria-titulo">Um dia na Ártemis</h2>
+          <p>Área verde, cantinhos de descanso e muitos amigos de quatro patas.</p>
+        </header>
+
+        <div class="gallery">
+          <figure class="gallery__item gallery__item--wide" data-reveal="mask" style="--i:0">
+            <img src="https://images.unsplash.com/photo-1534361960057-19889db9621e?w=900&h=460&fit=crop" alt="Cão correndo em um campo gramado" width="900" height="460" loading="lazy">
+            <figcaption>Área verde para correr à vontade</figcaption>
+          </figure>
+          <figure class="gallery__item gallery__item--tall" data-reveal="mask" style="--i:1">
+            <img src="https://images.unsplash.com/photo-1530281700549-e82e7bf110d6?w=460&h=920&fit=crop" alt="Cão de pelagem clara caminhando na areia" width="460" height="920" loading="lazy">
+            <figcaption>Passeios e brincadeiras</figcaption>
+          </figure>
+          <figure class="gallery__item" data-reveal="mask" style="--i:2">
+            <img src="https://images.unsplash.com/photo-1453227588063-bb302b62f50b?w=460&h=460&fit=crop" alt="Pug enrolado em uma manta macia sobre a cama" width="460" height="460" loading="lazy">
+            <figcaption>Cantinhos de descanso</figcaption>
+          </figure>
+          <figure class="gallery__item" data-reveal="mask" style="--i:3">
+            <img src="https://images.unsplash.com/photo-1561037404-61cd46aa615b?w=460&h=460&fit=crop" alt="Cão de pelagem branca e caramelo com orelhas em pé" width="460" height="460" loading="lazy">
+            <figcaption>Hóspedes de todos os tamanhos</figcaption>
+          </figure>
+          <figure class="gallery__item" data-reveal="mask" style="--i:4">
+            <img src="https://images.unsplash.com/photo-1576201836106-db1758fd1c97?w=460&h=460&fit=crop" alt="Filhote caminhando em um campo ao entardecer" width="460" height="460" loading="lazy">
+            <figcaption>Adaptação no tempo de cada um</figcaption>
+          </figure>
+          <figure class="gallery__item" data-reveal="mask" style="--i:5">
+            <img src="https://images.unsplash.com/photo-1541599540903-216a46ca1dc0?w=460&h=460&fit=crop" alt="Cão de grande porte deitado sobre piso de madeira" width="460" height="460" loading="lazy">
+            <figcaption>Espaço para os grandões</figcaption>
+          </figure>
+          <figure class="gallery__item gallery__item--wide" data-reveal="mask" style="--i:6">
+            <img src="https://images.unsplash.com/photo-1525253086316-d0c936c814f8?w=900&h=460&fit=crop" alt="Filhotes descansando juntos sobre uma cama" width="900" height="460" loading="lazy">
+            <figcaption>Soneca depois da brincadeira</figcaption>
+          </figure>
+          <figure class="gallery__item gallery__item--wide" data-reveal="mask" style="--i:7">
+            <img src="https://images.unsplash.com/photo-1477884213360-7e9d7dcc1e48?w=900&h=460&fit=crop" alt="Cão malhado passeando pela rua com a guia" width="900" height="460" loading="lazy">
+            <figcaption>Dog walk pelo bairro</figcaption>
+          </figure>
+        </div>
+        <p class="gallery-note">Acompanhe o dia a dia dos hóspedes no Instagram <a class="link-arrow" href="https://www.instagram.com/artemis.slz/" target="_blank" rel="noopener">@artemis.slz<span class="sr-only"> (abre em nova aba)</span></a></p>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         8. DEPOIMENTOS — prova social
+         =================================================================== -->
+    <section class="section" id="depoimentos" aria-labelledby="dep-titulo">
+      <div class="container">
+        <header class="section-head section-head--center" data-reveal" style="max-width: 745px;">
+          <div class="moon-rule" aria-hidden="true"><svg class="i-moon"><use href="#i-moon"/></svg></div>
+          <p class="eyebrow">Depoimentos</p>
+          <h2 id="dep-titulo">Tutores tranquilos, cães felizes</h2>
+        </header>
+
+        <div class="testimonials" data-stagger>
+          <figure class="quote">
+            <div class="quote__stars" role="img" aria-label="Avaliação: 5 de 5 estrelas">
+              <svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg>
+            </div>
+            <blockquote><p>“Viajei dez dias e recebi fotos do Thor todos os dias, correndo no gramado. Voltou para casa cansado e feliz. Pela primeira vez viajei tranquila.”</p></blockquote>
+            <figcaption><img class="quote__avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=120&h=120&fit=crop&crop=faces" alt="" width="46" height="46" loading="lazy"><div><strong>Camila R.</strong><span>Tutora do Thor · Hotel</span></div></figcaption>
+          </figure>
+          <figure class="quote">
+            <div class="quote__stars" role="img" aria-label="Avaliação: 5 de 5 estrelas">
+              <svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg>
+            </div>
+            <blockquote><p>“A Luna toma remédio duas vezes por dia e eu tinha medo de deixá-la. Ter veterinário no local fez toda a diferença.”</p></blockquote>
+            <figcaption><img class="quote__avatar" src="https://images.unsplash.com/photo-1522276498395-f4f68f7f8454?w=120&h=120&fit=crop" alt="" width="46" height="46" loading="lazy"><div><strong>Rafael M.</strong><span>Tutor da Luna · Hotel</span></div></figcaption>
+          </figure>
+          <figure class="quote">
+            <div class="quote__stars" role="img" aria-label="Avaliação: 5 de 5 estrelas">
+              <svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg>
+            </div>
+            <blockquote><p>“O Bento vai à creche três vezes por semana e já puxa a guia na porta. Em casa ficou muito mais calmo.”</p></blockquote>
+            <figcaption><img class="quote__avatar" src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=120&h=120&fit=crop&crop=faces" alt="" width="46" height="46" loading="lazy"><div><strong>Juliana S.</strong><span>Tutora do Bento · Creche</span></div></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         9. LOCALIZAÇÃO — mapa + redes sociais
+         =================================================================== -->
+    <section class="section section--nevoa" id="localizacao" aria-labelledby="loc-titulo">
+      <div class="container">
+        <header class="section-head section-head--center" data-reveal>
+          <div class="moon-rule" aria-hidden="true"><svg class="i-moon"><use href="#i-moon"/></svg></div>
+          <p class="eyebrow">Onde estamos</p>
+          <h2 id="loc-titulo">Venha nos visitar em São Luís</h2>
+        </header>
+        <div class="location">
+          <div class="map" data-reveal="zoom">
+            <!-- PLACEHOLDER: trocar pelo embed do endereço exato no Google Maps -->
+            <iframe title="Mapa com a localização da Ártemis em São Luís – MA" src="https://maps.google.com/maps?q=S%C3%A3o%20Lu%C3%ADs%20-%20MA&z=12&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+          <div class="location__card" data-reveal="right">
+            <div class="deco-moon" aria-hidden="true"></div>
+            <h3>Ártemis Creche · Hotel</h3>
+            <ul class="info-list">
+              <li><svg aria-hidden="true"><use href="#i-pin"/></svg><address>Endereço completo a confirmar<br>São Luís – MA</address></li>
+              <li><svg aria-hidden="true"><use href="#i-clock"/></svg><span>Hotel: 24 horas<br>Creche: segunda a sexta</span></li>
+              <li><svg aria-hidden="true"><use href="#i-phone"/></svg><a href="https://wa.me/5598987811784" target="_blank" rel="noopener">(98) 98781-1784<span class="sr-only"> — WhatsApp, abre em nova aba</span></a></li>
+              <li><svg aria-hidden="true"><use href="#i-mail"/></svg><a href="mailto:contato@artemisslz.com.br">contato@artemisslz.com.br</a></li>
+            </ul>
+            <div class="social">
+              <a href="https://www.instagram.com/artemis.slz/" target="_blank" rel="noopener" aria-label="Instagram da Ártemis (abre em nova aba)"><svg aria-hidden="true"><use href="#i-instagram"/></svg></a>
+              <a href="https://www.facebook.com/artemis.slz" target="_blank" rel="noopener" aria-label="Facebook da Ártemis (abre em nova aba)"><svg aria-hidden="true"><use href="#i-facebook"/></svg></a>
+              <a href="https://wa.me/5598987811784" target="_blank" rel="noopener" aria-label="WhatsApp da Ártemis (abre em nova aba)"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         10. FAQ — acordeão acessível
+         =================================================================== -->
+    <section class="section" id="faq" aria-labelledby="faq-titulo">
+      <div class="container faq-wrap">
+        <div class="faq-aside" data-reveal style="max-width: 800px;">
+          <div class="section-head section-head--center" style="margin-bottom:1.5rem; max-width: 800px;">
+            <div class="moon-rule" aria-hidden="true"><svg class="i-moon"><use href="#i-moon"/></svg></div>
+            <p class="eyebrow">Dúvidas frequentes</p>
+            <h2 id="faq-titulo">Tudo o que você precisa saber</h2>
+          </div>
+        </div>
+
+        <div class="faq" data-stagger>
+          <div class="faq__item">
+            <h3 class="faq__q"><button class="faq__btn" type="button" aria-expanded="false" aria-controls="faq-1" id="faq-1-btn">Quais vacinas são obrigatórias?<span class="faq__icon" aria-hidden="true"></span></button></h3>
+            <div class="faq__panel" id="faq-1" role="region" aria-labelledby="faq-1-btn"><div><p>Pedimos a carteira de vacinação em dia com a V8 ou V10, antirrábica, gripe canina (tosse dos canis) e giárdia, além de vermifugação e controle de pulgas e carrapatos recentes. Na avaliação conferimos tudo com você.</p></div></div>
+          </div>
+          <div class="faq__item">
+            <h3 class="faq__q"><button class="faq__btn" type="button" aria-expanded="false" aria-controls="faq-2" id="faq-2-btn">Preciso levar a ração do meu cão?<span class="faq__icon" aria-hidden="true"></span></button></h3>
+            <div class="faq__panel" id="faq-2" role="region" aria-labelledby="faq-2-btn"><div><p>Sim. Para evitar desconfortos, mantemos a mesma ração e os mesmos horários de casa. Leve a quantidade para toda a estadia, de preferência porcionada, e nos conte sobre petiscos e restrições.</p></div></div>
+          </div>
+          <div class="faq__item">
+            <h3 class="faq__q"><button class="faq__btn" type="button" aria-expanded="false" aria-controls="faq-3" id="faq-3-btn">Como funciona o período de adaptação?<span class="faq__icon" aria-hidden="true"></span></button></h3>
+            <div class="faq__panel" id="faq-3" role="region" aria-labelledby="faq-3-btn"><div><p>Antes da primeira estadia, recomendamos um dia de adaptação na creche. Assim o seu cão conhece o espaço, a equipe e os amigos, e nós entendemos o jeito dele de brincar e descansar.</p></div></div>
+          </div>
+          <div class="faq__item">
+            <h3 class="faq__q"><button class="faq__btn" type="button" aria-expanded="false" aria-controls="faq-4" id="faq-4-btn">Quais são as regras da casa?<span class="faq__icon" aria-hidden="true"></span></button></h3>
+            <div class="faq__panel" id="faq-4" role="region" aria-labelledby="faq-4-btn"><div><p>Vacinas em dia, cães sociáveis e fêmeas fora do cio. Machos não castrados passam por avaliação de comportamento. Os horários de entrada e saída são combinados na reserva para manter a rotina tranquila de todos.</p></div></div>
+          </div>
+          <div class="faq__item">
+            <h3 class="faq__q"><button class="faq__btn" type="button" aria-expanded="false" aria-controls="faq-5" id="faq-5-btn">Vocês aceitam cães de grande porte?<span class="faq__icon" aria-hidden="true"></span></button></h3>
+            <div class="faq__panel" id="faq-5" role="region" aria-labelledby="faq-5-btn"><div><p>Sim! Recebemos cães de todos os tamanhos. Os grupos de brincadeira são organizados por porte e temperamento para que todos se divirtam com segurança.</p></div></div>
+          </div>
+        </div>
+
+        <div class="section-head section-head--center" style="margin-bottom:1.5rem">
+             <p>Não encontrou sua resposta? A gente responde rapidinho pelo WhatsApp.</p>
+          <a class="btn btn--ghost" href="https://wa.me/5598987811784?text=Ol%C3%A1%2C%20%C3%81rtemis!%20Tenho%20uma%20d%C3%BAvida." target="_blank" rel="noopener" aria-label="Tirar dúvida pelo WhatsApp (abre em nova aba)"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg> Perguntar</a>
+        </div>
+
+        
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         11. CONTATO / RESERVA — painel colorido + card de formulário
+             sobreposto (inspirado na ref. "Book your pet's stay")
+         =================================================================== -->
+    <section class="section booking-section" id="contato" aria-labelledby="contato-titulo" style="padding-top: 0 !important;">
+      <div class="container">
+        <div class="booking">
+
+          <!-- Painel em Azul Sereno com texto, traços decorativos e o pug recortado -->
+          <div class="booking__panel">
+            <svg class="booking__doodles" viewBox="0 0 600 420" aria-hidden="true" focusable="false">
+              <!-- lua crescente em traço -->
+              <path d="M520 70a46 46 0 1 1-52-52 36 36 0 0 0 52 52Z" />
+              <!-- estrelas -->
+              <path d="M440 120v18M431 129h18" /><path d="M560 160v12M554 166h12" /><path d="M380 40v12M374 46h12" />
+              <!-- bolinha -->
+              <circle cx="470" cy="330" r="34" /><path d="M440 314c20 6 42 6 60 0M440 346c20-6 42-6 60 0" />
+              <!-- osso -->
+              <path d="M300 372h70m-70 0a9 9 0 1 1-6-15 9 9 0 1 1 6 15Zm70 0a9 9 0 1 0 6-15 9 9 0 1 0-6 15Z" transform="rotate(-12 335 372)" />
+            </svg>
+
+            <div class="booking__text" data-reveal="left">
+              <p class="eyebrow">Reservas</p>
+              <h2 id="contato-titulo" style="font-size: 53px;">A melhor estadia para o seu melhor amigo!</h2>
+              <p>Nosso hotel é o lugar ideal para o seu cão enquanto você viaja ou trabalha.</p>
+              <div class="contact__direct">
+                <a href="https://wa.me/5598987811784" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg> (98) 98781-1784<span class="sr-only"> — WhatsApp, abre em nova aba</span></a>
+                <a href="mailto:contato@artemisslz.com.br"><svg aria-hidden="true"><use href="#i-mail"/></svg> contato@artemisslz.com.br</a>
+              </div>
+            </div>
+
+            <img class="booking__dog" src="assets/pug.webp" alt="Pug sentado, sorrindo com a língua de fora" width="600" height="940"  loading="lazy">
+          </div>
+
+          <!-- Card do formulário (envia via WhatsApp) -->
+          <div class="booking__card" data-reveal="right">
+            <!-- <img class="booking__peek" src="assets/32434547658568.webp" alt="" width="660" height="330" loading="lazy"> -->
+            <h3>Reserve a estadia!</h3>
+            <p class="booking__sub">Preparamos férias completas para o seu melhor amigo.</p>
+
+            <form id="form-reserva" novalidate>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="checkin">Entrada</label>
+                  <input id="checkin" name="checkin" type="date" aria-describedby="checkin-erro">
+                  <span class="field__error" id="checkin-erro" aria-live="polite"></span>
+                </div>
+                <div class="field">
+                  <label for="checkout">Saída</label>
+                  <input id="checkout" name="checkout" type="date" aria-describedby="checkout-erro">
+                  <span class="field__error" id="checkout-erro" aria-live="polite"></span>
+                </div>
+
+                <div class="field field--full">
+                  <label for="servico">Serviço <span class="req" aria-hidden="true">*</span></label>
+                  <select id="servico" name="servico" required aria-describedby="servico-erro">
+                    <option value="">Qual serviço você procura?</option>
+                    <option>Hotel Pet</option>
+                    <option>Creche canina</option>
+                    <option>Dog walk</option>
+                    <option>Pet sitter</option>
+                  </select>
+                  <span class="field__error" id="servico-erro" aria-live="polite"></span>
+                </div>
+
+                <div class="field field--full">
+                  <span class="field__label" id="quem-label">Quem vem com você?</span>
+                  <div class="field-row">
+                    <select id="porte" name="porte" aria-labelledby="quem-label porte-sr">
+                      <option value="">Porte do cão</option>
+                      <option value="pequeno">Pequeno</option>
+                      <option value="médio">Médio</option>
+                      <option value="grande">Grande</option>
+                      <option value="gigante">Gigante</option>
+                    </select>
+                    <span class="sr-only" id="porte-sr">Porte do cão</span>
+                    <div class="stepper" role="group" aria-label="Quantidade de cães">
+                      <button type="button" class="stepper__btn" data-step="-1" aria-label="Diminuir quantidade de cães">−</button>
+                      <input id="qtd" name="qtd" type="number" min="1" max="6" value="1" inputmode="numeric" aria-label="Quantidade de cães">
+                      <button type="button" class="stepper__btn" data-step="1" aria-label="Aumentar quantidade de cães">+</button>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="field">
+                  <label for="nome">Seu nome <span class="req" aria-hidden="true">*</span></label>
+                  <input id="nome" name="nome" type="text" autocomplete="name" required aria-describedby="nome-erro">
+                  <span class="field__error" id="nome-erro" aria-live="polite"></span>
+                </div>
+                <div class="field">
+                  <label for="telefone">WhatsApp <span class="req" aria-hidden="true">*</span></label>
+                  <input id="telefone" name="telefone" type="tel" autocomplete="tel" inputmode="tel" placeholder="(98) 90000-0000" required aria-describedby="telefone-erro">
+                  <span class="field__error" id="telefone-erro" aria-live="polite"></span>
+                </div>
+                <div class="field field--full">
+                  <label for="pet">Nome do seu cão <span class="req" aria-hidden="true">*</span></label>
+                  <input id="pet" name="pet" type="text" required aria-describedby="pet-erro">
+                  <span class="field__error" id="pet-erro" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div class="booking__actions">
+                <button class="btn" type="submit"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg> Consultar disponibilidade</button>
+              </div>
+              <!-- <p class="form-status" role="status" aria-live="polite"></p> -->
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================================================================
+       12. FOOTER
+       =================================================================== -->
+  <footer class="site-footer on-dark">
+    <div class="deco-moon" aria-hidden="true"></div>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="assets/artemis-v3-inicial-horizontal-negativo.svg" alt="Ártemis Creche · Hotel" width="180" height="64">
+          <p>Hospedagem e creche para cães em São Luís. Cuidado de dia, proteção de noite.</p>
+           <div class="social">
+              <a href="https://www.instagram.com/artemis.slz/" target="_blank" rel="noopener" aria-label="Instagram da Ártemis (abre em nova aba)"><svg aria-hidden="true"><use href="#i-instagram"/></svg></a>
+              <a href="https://www.facebook.com/artemis.slz" target="_blank" rel="noopener" aria-label="Facebook da Ártemis (abre em nova aba)"><svg aria-hidden="true"><use href="#i-facebook"/></svg></a>
+              <a href="https://wa.me/5598987811784" target="_blank" rel="noopener" aria-label="WhatsApp da Ártemis (abre em nova aba)"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg></a>
+            </div>
+        </div>
+        <nav aria-label="Links do rodapé">
+          <h2>Navegação</h2>
+          <ul class="footer-links">
+            <li><a href="#">Sobre nós</a></li>
+            <li><a href="#">O espaço</a></li>
+            <li><a href="index.html#depoimentos">Depoimentos</a></li>
+            <li><a href="index.html#faq">Dúvidas</a></li>
+            <!-- Blog: página a ser criada -->
+            <li><a href="blog.html">Blog</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h2>Serviços</h2>
+          <ul class="footer-links">
+            <li><a href="hotel-pet.html">Hotel pet</a></li>
+            <li><a href="#">Day care · creche canina</a></li>
+            <li><a href="#">Dog walk · passeio de cães</a></li>
+            <li><a href="#">Pet sitter · cuidador em domicílio</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Contato</h2>
+          <ul class="footer-links">
+            <li><a href="https://wa.me/5598987811784" target="_blank" rel="noopener">WhatsApp (98) 98781-1784<span class="sr-only"> (abre em nova aba)</span></a></li>
+            <li><a href="mailto:contato@artemisslz.com.br">contato@artemisslz.com.br</a></li>
+            <li><a href="https://www.instagram.com/artemis.slz/" target="_blank" rel="noopener">Instagram @artemis.slz<span class="sr-only"> (abre em nova aba)</span></a></li>
+            <li>São Luís – MA</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span data-year>2026</span> Ártemis Creche · Hotel. Todos os direitos reservados.</p>
+        <img src="assets/BLOB.svg" alt="" width="130px">
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botão flutuante do WhatsApp -->
+  <a class="wa-float" href="https://wa.me/5598987811784?text=Ol%C3%A1%2C%20%C3%81rtemis!" target="_blank" rel="noopener" aria-label="Conversar pelo WhatsApp (abre em nova aba)">
+    <svg aria-hidden="true"><use href="#i-whatsapp"/></svg>
+  </a>
+
+</body>
+</html>
