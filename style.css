@@ -770,6 +770,34 @@ address { font-style: normal; }
 .stage-card--center .stage-card__face { width: 60%; max-width: 270px; }
 .stage-card:hover .stage-card__face { transform: translateY(-5px) scale(1.1); }
 
+/* ---------- Banner: hospedagem para gatos ---------- */
+.cat-banner {
+  position: relative; overflow: hidden; margin-top: clamp(1.5rem, 3vw, 2rem);
+  display: grid; grid-template-columns: 1.15fr 1fr; gap: clamp(1.5rem, 4vw, 3rem); align-items: center;
+  background: var(--white); border-radius: var(--r-lg); padding: clamp(1.75rem, 4vw, 3rem) clamp(1.5rem, 4vw, 3.5rem);
+}
+.cat-badge {
+  display: inline-flex; align-items: center; padding: .4rem .95rem; margin-bottom: 1rem; border-radius: var(--r-pill);
+  background: var(--nevoa); color: var(--sereno); font-size: .76rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase;
+}
+.cat-banner h2 { font-size: clamp(1.8rem, 3.2vw, 2.6rem); margin-bottom: .6rem; }
+.cat-banner__text > p { color: var(--ink-soft); max-width: 480px; margin-bottom: 1.5rem; }
+.cat-features { display: flex; flex-direction: row; justify-content: space-between; gap: 1rem; margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
+.cat-features li { display: flex; flex-direction: column; gap: .55rem; font-size: .88rem; font-weight: 500; color: var(--navy); line-height: 1.3; }
+.cat-features__icon { width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; background: var(--nevoa); color: var(--sereno); }
+.cat-features__icon svg { width: 22px; height: 22px; }
+.cat-features__icon svg { fill: currentColor; } /* a lua é preenchida; os demais ícones são em traço */
+.cat-banner__media { position: relative; justify-self: center; width: min(100%, 380px); aspect-ratio: 1; }
+.cat-banner__blob { /* forma orgânica em Azul Luar atrás da foto */
+  position: absolute; inset: 4% -6% -4% 6%; background: var(--luar); opacity: .55;
+  border-radius: 44% 56% 58% 42% / 46% 58% 42% 54%; animation: blob 18s var(--ease-in-out) infinite alternate;
+}
+.cat-banner__photo {
+  position: relative; width: 100%; height: 100%; object-fit: cover;
+  border-radius: 58% 42% 46% 54% / 52% 44% 56% 48%; box-shadow: var(--shadow-lift);
+}
+.cat-banner__note { position: absolute; left: -6%; bottom: 12%; animation: floaty 6s var(--ease-in-out) infinite alternate; }
+
 /* =====================================================================
    ===== 19. RESPONSIVE MEDIA QUERIES =====
    Todas as media queries do site estão agrupadas aqui.
@@ -789,6 +817,12 @@ address { font-style: normal; }
 
 /* --- até 900px (tablet) --- */
 @media (max-width: 900px) {
+  /* Banner de gatos: empilhado e centralizado */
+  .cat-banner { grid-template-columns: 1fr; text-align: center; }
+  .cat-banner__text > p { margin-inline: auto; }
+  .cat-banner__media { grid-row: 1; width: min(80%, 320px); }
+  .cat-features { grid-template-columns: repeat(2, 1fr); text-align: left; }
+
   /* Submenu dentro do menu mobile: abre em linha, sem flutuar */
   .nav__item--has-sub { display: flex; flex-direction: column; align-items: center; }
   .nav__submenu, .nav__item--has-sub:hover .nav__submenu { position: static; transform: none; opacity: 1; visibility: visible; display: none; min-width: 0; margin-top: .75rem; padding: 0; background: transparent; box-shadow: none; }
@@ -863,6 +897,10 @@ address { font-style: normal; }
 
 /* --- até 640px (mobile) --- */
 @media (max-width: 640px) {
+  .cat-features li { flex-direction: row; align-items: center; }
+  .cat-features { grid-template-columns: 1fr; }
+  .cat-banner__note { left: 50%; transform: translateX(-50%); bottom: -4%; animation: none; white-space: nowrap; }
+
   .field-row { grid-template-columns: 1fr; }
   .stepper { justify-content: space-between; }
   .booking__text { padding-bottom: 11rem; }
