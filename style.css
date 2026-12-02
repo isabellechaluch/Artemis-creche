@@ -455,7 +455,7 @@ address { font-style: normal; }
 .social svg { width: 20px; height: 20px; }
 
 /* ===== 14. FAQ (ACORDEÃO) ===== */
-.faq-wrap { display: grid; grid-template-columns: 1fr; gap: clamp(1.5rem, 3vw, 2.5rem); max-width: 900px; } /* coluna única: título em cima, acordeão embaixo */
+.faq-wrap { display: grid; grid-template-columns: minmax(0, 1fr); gap: clamp(1.5rem, 3vw, 2.5rem); max-width: 900px; } /* coluna única: título em cima, acordeão embaixo */
 .faq-aside { text-align: center; max-width: 640px; margin-inline: auto; }
 .faq-aside p { color: var(--ink-soft); }
 .faq { border-top: 1px solid var(--line); }
@@ -798,6 +798,11 @@ address { font-style: normal; }
 }
 .cat-banner__note { position: absolute; left: -6%; bottom: 12%; animation: floaty 6s var(--ease-in-out) infinite alternate; }
 
+/* Variação do banner de gatos como seção de duas colunas (página Hotel pet) */
+.cat-banner--section { background: transparent; border-radius: 0; overflow: visible; margin-top: 0; padding-block: 0; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 6vw, 5rem); }
+.cat-banner--section .cat-banner__media { width: min(100%, 440px); }
+.cat-banner > * { min-width: 0; } /* evita que o conteúdo force a largura da coluna */
+
 /* =====================================================================
    ===== 19. RESPONSIVE MEDIA QUERIES =====
    Todas as media queries do site estão agrupadas aqui.
@@ -868,7 +873,7 @@ address { font-style: normal; }
   .stage-card__face, .stage-card--center .stage-card__face { width: min(62%, 220px); }
   .stage-card--center { grid-column: 1 / -1; grid-row: 1; }
 
-  .why, .about, .location, .faq-wrap, .contact, .page-hero__grid, .cta-band { grid-template-columns: 1fr; }
+  .why, .about, .location, .faq-wrap, .contact, .page-hero__grid, .cta-band { grid-template-columns: minmax(0, 1fr); } /* minmax evita que conteúdo longo estoure a largura no celular */
   .why__media { max-width: 520px; margin-inline: auto; width: 100%; }
   .faq-aside { position: static; text-align: center; }
   .faq-aside .moon-rule { justify-content: center; }
@@ -897,6 +902,7 @@ address { font-style: normal; }
 
 /* --- até 640px (mobile) --- */
 @media (max-width: 640px) {
+  .cat-features { flex-wrap: wrap; justify-content: center; }
   .cat-features li { flex-direction: row; align-items: center; }
   .cat-features { grid-template-columns: 1fr; }
   .cat-banner__note { left: 50%; transform: translateX(-50%); bottom: -4%; animation: none; white-space: nowrap; }
